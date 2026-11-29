@@ -1,0 +1,26 @@
+# DSO Correction Tool — Python dependencies
+# Pinned to versions known to work together as of late 2025.
+# Install with:    pip install -r requirements.txt
+
+# --- LangChain (LLM orchestration) ---
+langchain==0.3.27
+langchain-core==0.3.78
+langchain-openai==0.3.34
+langchain-anthropic==0.3.21
+
+# --- Google APIs (Drive, Sheets, Vision) ---
+google-api-python-client==2.184.0
+google-auth==2.43.0
+google-auth-oauthlib==1.2.2
+google-cloud-vision==3.10.2
+gspread==6.2.1
+
+# --- PDF -> image (page 1 only) ---
+# Note: this library needs the Poppler binary on PATH (see SETUP CHECKLIST in main.py).
+pdf2image==1.17.0
+Pillow==11.3.0
+
+# --- Utilities ---
+python-dotenv==1.1.1
+pydantic>=2.0,<3.0
+pytz==2025.2
